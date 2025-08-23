@@ -79,6 +79,21 @@ syntax on
 " disable double-click
 ":map <2-LeftMouse> <Nop>
 ":map! <2-LeftMouse> <Nop>
+"
+"set mouse=a
+"let g:NERDTreeMouseMode=3 
+
+function NERDTreeMouse()
+    if (&ft ==? "nerdtree")
+        set mouse=a
+    else
+        set mouse=
+    endif
+endfunction
+
+au FileType * :call NERDTreeMouse()
+au WinEnter * :call NERDTreeMouse()
+au WinLeave * :call NERDTreeMouse()
 
 
 " disable autofold

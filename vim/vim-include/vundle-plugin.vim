@@ -13,10 +13,12 @@ Plugin 'gmarik/vundle'
 "Plugin 'vimprj'
 "Plugin 'DfrankUtil'
 "Plugin 'The-NERD-tree'
+Plugin 'preservim/nerdtree'
 "Plugin 'francoiscabrol/ranger.vim'
 "Plugin 'git://github.com/klen/python-mode.git'
 "Plugin 'scrooloose/syntastic'
 "
+
 Plugin 'hashivim/vim-terraform'
 Plugin 'jvirtanen/vim-hcl'
 
@@ -26,7 +28,8 @@ Plugin 'fatih/vim-go'
 
 " for PlantUml
 "Plugin 'scrooloose/vim-slumlord'
-"Plugin 'weirongxu/plantuml-previewer.vim'
+"Plugin 'tyru/open-browser.vim'
+Plugin 'weirongxu/plantuml-previewer.vim'
 "
 "
 Plugin 'sheerun/vim-polyglot'

@@ -42,6 +42,9 @@ function! VimGoSetup()
   " Use new vim 8.2 popup windows for Go Doc
   let g:go_doc_popup_window = 1
 
+  " vim 버전 경고
+  let g:go_version_warning = 0
+
   "let g:go_fmt_command = "gofmt"
   "let g:go_fmt_command = "goimports"
   
@@ -86,9 +89,10 @@ function! VimGoSetup()
   let g:go_highlight_array_whitespace_error = 1
 
 
+  " dianostics 기능이 vim swap 파일을 만들고 느리게 만든다.
   "let g:go_diagnostics_enabled = 1
-  "let g:go_diagnostics_level = 2
-  let g:go_diagnostics_level = 0
+  let g:go_diagnostics_level = 2
+  "let g:go_diagnostics_level = 0
   let g:go_highlight_diagnostic_errors = 1
   let g:go_highlight_diagnostic_warnings = 1
 
@@ -97,7 +101,7 @@ function! VimGoSetup()
   "let g:go_def_mode='godef' " gopls, godef, guru
   "let g:go_def_mode='guru' " gopls, godef, guru
   let g:go_def_mode='gopls' " gopls, godef, guru
-  let g:go_info_mode='gopls'
+  "let g:go_info_mode='gopls'
   "let g:go_gopls_enabled = 0
 
   "let g:go_guru_scope = ["github.com/cloud-pi/kraken"]

@@ -17,10 +17,10 @@ map 	<F2> 	:w!<CR>
 imap 	<F2> 	<C-O>:w!<CR>
 
 " Run make
-map 	<F3> 	:call DoMake()<CR>
-imap 	<F3> 	<C-O>:call DoMake()<CR>
-"map 	<F3> 	:make!<CR>
-"imap 	<F3> 	<C-O>:make!<CR>
+"map 	<F3> 	:call DoMake()<CR>
+"imap 	<F3> 	<C-O>:call DoMake()<CR>
+map 	<F3> 	:make!<CR>
+imap 	<F3> 	<C-O>:make!<CR>
 
 map 	<F4>	:make! custom<CR>
 imap 	<F4> 	<C-O>:make! custom<CR>
@@ -42,10 +42,14 @@ map 	<F6> 	[i
 " 선택된 파일 열기
 "map 	<F7> 	O
 
+
 "
 "map 	<F8>
 map		<F8>	:call ToggleVimGoDiagnostics() <CR>
 imap	<F8>	<C-O>:call ToggleVimGoDiagnostics() <CR>
+
+map <F8> 	:call ToggleVimGoDiagnostics() <CR>
+imap <F8> 	<C-O>:call ToggleVimGoDiagnostics() <CR>
 
 " 무조건 종료
 "map 	<F9> 	:q!<CR>
@@ -90,6 +94,7 @@ imap 	<F9> 	<C-O>:GoRename
 
 "map <F9>    :call MakeDoxygenComment()<CR>
 "map <F10> 	:call InsertFileDesc()<CR>
+nnoremap <F10> :NERDTreeToggle<CR>
 "map <F11> 	:call InsertHeaderFileDesc()<CR>
 "map <F12> 	:call InsertExcludeTag()<CR>
 "map <F12> 	:NERDTreeToggle<CR>

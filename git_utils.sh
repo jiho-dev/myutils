@@ -82,3 +82,6 @@ git_gen_tag() {
 	#echo "run to push tags: git push upstream --tags"
 }
 
+git_commit_push() {
+	git commit -a -m "WIP"; git push
+}
