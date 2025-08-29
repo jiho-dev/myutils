@@ -81,7 +81,7 @@ function! VimGoSetup()
   let g:go_highlight_extra_types = 1
   let g:go_highlight_build_constraints = 1
 
-  let g:go_code_completion_enabled = 1
+  let g:go_code_completion_enabled = 0
 
   " 검증 되지 않은 것들 
   let g:go_highlight_string_spellcheck = 1
@@ -106,7 +106,12 @@ function! VimGoSetup()
 
   "let g:go_guru_scope = ["github.com/cloud-pi/kraken"]
   "
-  " let g:go_gopls_options = ['-remote=auto']
+  "let g:go_gopls_options = ['-remote=auto']
+  "let g:go_gopls_options = ['-remote=unix;/tmp/gopls-daemon-socket -logfile=/tmp/gopls-daemon-client.log -debug=:1 -rpc-trace ']
+  "let g:go_gopls_options = ['-remote=unix;/tmp/gopls-daemon-socket']
+  "let g:go_gopls_options = ['-remote=unix;/tmp/gopls-daemon-socket', '-remote.logfile=/tmp/gopls-daemon-client.log', '-debug=:1', '-vv']
+  "let g:go_gopls_options = ['-remote=unix;/tmp/gopls-daemon-socket', '-vv']
+  let g:go_gopls_options = ['-remote=:3377', '-vv']
   "let g:go_template_autocreate = 0
   "let g:go_test_timeout= '1s'
   "let g:go_test_show_name = 1
@@ -114,6 +119,12 @@ function! VimGoSetup()
   " for debugging
   "let g:go_echo_command_info=1
   "let g:go_debug=['shell-commands', 'debugger-commands']
+  "
+  " for gopls test
+  " /home/jiho.jung/go/bin/gopls serve -listen "unix;/tmp/gopls-daemon-socket" -debug=localhost:6060 -rpc.trace
+  "ssh -tt -L 6060:127.0.0.1:6060 -p 22 mars
+  "gopls -remote="unix;/tmp/gopls-daemon-socket" -logfile=/tmp/gopls-daemon-client.log -debug=:0 -rpc.trace
+
 
 endfunction
 call VimGoSetup()
