@@ -66,7 +66,7 @@ function! PymodeSetup()
 
 	let g:pymode_lint_sort = ['E', 'C', 'I']
 
-	"let g:pymode_rope_goto_definition_bind = "<C-]>"
+	let g:pymode_rope_goto_definition_bind = "<C-]>"
 
 	" do not open document window
 	set completeopt=menu

@@ -1,3 +1,3 @@
 " swap file
-"set noswapfile
+set noswapfile
 set directory=$HOME/.vimswp/

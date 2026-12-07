@@ -20,21 +20,26 @@ Plugin 'preservim/nerdtree'
 "
 
 Plugin 'hashivim/vim-terraform'
-Plugin 'jvirtanen/vim-hcl'
+"Plugin 'jvirtanen/vim-hcl'
 
 " use v1.28: git checkout tags/v1.28 -b tag-v1.28
 Plugin 'fatih/vim-go'
 "Plugin 'Valloric/YouCompleteMe'
+"Plugin 'ycm-core/YouCompleteMe'
 
 " for PlantUml
 "Plugin 'scrooloose/vim-slumlord'
 "Plugin 'tyru/open-browser.vim'
-Plugin 'weirongxu/plantuml-previewer.vim'
+"Plugin 'weirongxu/plantuml-previewer.vim'
 "
 "
-Plugin 'sheerun/vim-polyglot'
+"Plugin 'sheerun/vim-polyglot'
+"
+"Plugin 'drewipson/glowing-vim-markdown-preview'
 
+Plugin 'cespare/vim-toml'
 
+"Plugin 'jclsn/glow.vim'
 
 "
 "

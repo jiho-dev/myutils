@@ -85,3 +85,7 @@ git_gen_tag() {
 git_commit_push() {
 	git commit -a -m "WIP"; git push
 }
+
+gitup() {
+	git update-index --refresh
+}
